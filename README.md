@@ -8,21 +8,25 @@
 
 <div align="center">
 
-<h2 align="center"><b>📬 Secure Communication</b></h2>
+<h2 align="center"><b>Secure Communication</b></h2>
 
-If you want to communicate with me <b>securely</b>, you can download my public GPG key below and send your encrypted messages to: <b>alpha-bet@tutamail.com</b>
+<p>
+  If you want to communicate with me <b>securely</b>, you can download my public GPG key below and send your encrypted messages to: <b>alpha-bet@tutamail.com</b>
+</p>
 
-<br><br>
+<br>
 
-<a href="https://raw.githubusercontent.com/alpha-bet-writeups/alpha-bet-writeups.github.io/main/Alpha-Bet-PUBLIC-KEY.asc">
-  <img src="https://img.shields.io/badge/Download-GPG_Key-blue?style=for-the-badge&logo=key&logoColor=white" alt="Download GPG Key">
-</a>
+<p>
+  <a href="https://raw.githubusercontent.com/alpha-bet-writeups/alpha-bet-writeups.github.io/main/Alpha-Bet-PUBLIC-KEY.asc">
+    <img src="https://img.shields.io/badge/Download-GPG_Key-blue?style=for-the-badge&logo=key&logoColor=white" alt="Download GPG Key">
+  </a>
+</p>
 
 </div>
 
+<br>
 
-
-### 📝 Featured Writeups & Research
+### Featured Writeups & Research
 
 | Article Title | Category | Difficulty | Link |
 | :--- | :--- | :---: | :---: |
