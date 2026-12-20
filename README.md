@@ -30,7 +30,7 @@
 
 <br>
 
-### Featured Writeups & Research
+### Writeups & Research
 
 | Article Title | Category | Difficulty | Link |
 | :--- | :--- | :---: | :---: |
