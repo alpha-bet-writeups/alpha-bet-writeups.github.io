@@ -11,7 +11,11 @@
 <h2 align="center"><b>Secure Communication</b></h2>
 
 <p>
-  If you want to communicate with me <b>securely</b>, you can download my public GPG key below and send your encrypted messages to: <b>alpha-bet@tutamail.com</b>
+  If you want to communicate with me <b>securely</b>, you can download my public GPG key below and send your encrypted messages to:
+</p>
+
+<p>
+  <b>alpha-bet@tutamail.com</b>
 </p>
 
 <br>
