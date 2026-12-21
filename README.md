@@ -6,6 +6,14 @@
 > Focus: Network Infrastructure Vulnerabilities, Active Directory Security.
 ---
 
+### Writeups & Research
+
+| Article Title | Category | Difficulty | Link |
+| :--- | :--- | :---: | :---: |
+| **PATH Hijacking & Privilege Escalation** | Linux / Escalation | `Beginner` | [🔗 Read ](https://alpha-bet-writeups.github.io/WriteUps/Linux_Path) |
+| **UnrealIRCd 3.2.8.1 Backdoor** | linux / Exploitation | `Intermediate` | [🔗 Read ](https://alpha-bet-writeups.github.io/WriteUps/UnrealIRCd_3.2.8.1) |
+
+
 <div align="center">
 
 <h2 align="center"><b>Secure Communication</b></h2>
@@ -29,10 +37,3 @@
 </div>
 
 <br>
-
-### Writeups & Research
-
-| Article Title | Category | Difficulty | Link |
-| :--- | :--- | :---: | :---: |
-| **PATH Hijacking & Privilege Escalation** | Linux / Escalation | `Beginner` | [🔗 Read ](https://alpha-bet-writeups.github.io/WriteUps/Linux_Path) |
-| **UnrealIRCd 3.2.8.1 Backdoor** | linux / Exploitation | `Intermediate` | [🔗 Read ](https://alpha-bet-writeups.github.io/WriteUps/UnrealIRCd_3.2.8.1) |
