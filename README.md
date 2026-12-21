@@ -1,6 +1,6 @@
 ![Visits](https://visitor-badge.laobi.icu/badge?page_id=alpha-bet)
 
-# `root@alpha-bet:~# whoami`
+# root@alpha-bet:~# whoami
 
 > **Security Researcher & Infrastructure Penetration Testing**  
 > Focus: Network Infrastructure Vulnerabilities, Active Directory Security.
