@@ -7,6 +7,7 @@
 | Topic | Category | Link | Status |
 | :--- | :--- | :--- | :--- |
 | What is Active Directory & Domain Controller | Fundamentals | [Read](https://alpha-bet-writeups.github.io/ADUnderAttack/ad-and-dc-guide) | Done |
+| What is kerberos | Fundamentals | [Read](https://alpha-bet-writeups.github.io/ADUnderAttack/ADAttacksList) | in progress |
 
 # NTLM & Authentication Attacks
 
