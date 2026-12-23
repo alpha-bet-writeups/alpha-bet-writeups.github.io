@@ -1,9 +1,21 @@
 ![Visits](https://visitor-badge.laobi.icu/badge?page_id=alpha-bet)
 
+![Visits](https://visitor-badge.laobi.icu/badge?page_id=alpha-bet)
+
 # root@alpha-bet:~# whoami
 
 > **Security Researcher & Infrastructure Penetration Testing**  
 > Focus: Network Infrastructure Vulnerabilities, Active Directory Security.
+
+<br>
+
+---
+
+<br>
+
+### AD Under Attack
+
+[→ Open List](https://alpha-bet-writeups.github.io/ADUnderAttack/ADAttacksList)
 
 <br>
 
