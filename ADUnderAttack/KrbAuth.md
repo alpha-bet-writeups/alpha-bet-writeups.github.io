@@ -59,7 +59,7 @@ First, you type your username and password. Your computer asks the KDC for a **T
   - **Locked with your User Key (you can open this):** Your **TGT Session Key** (Logon Session Key), how long it lasts, and a few flags.
   - **TGT locked with the `krbtgt` Key (you cannot open this):** A sealed note with your client ID, realm, timestamp, and a copy of that TGT Session Key. Only the KDC can read it later.
 
-> **Image Placeholder 1 (TGT Flow):**
+> **TGT Flow :**
 ![Kerberos TGT Flow](https://raw.githubusercontent.com/alpha-bet-writeups/img/main/img/ADUnderAttack/KrbAuth/TGT.png)
 
 ### 2. Requesting a Service Ticket (TGS-REQ & TGS-REP)
@@ -71,7 +71,7 @@ Now you double-click a shared folder or internal app. Your computer doesn't ask 
   - **Locked with the TGT Session Key (you can open this):** A **Service Session Key** (made just for this one service), the SPN, and its lifetime.
   - **Service Ticket locked with the Service's Key (you cannot open this):** A sealed pass containing your client ID, realm, timestamp, and a copy of that Service Session Key.
 
-> **Image Placeholder 2 (TGS Flow):**
+> **TGS Flow :**
 ![Kerberos TGS Flow](https://raw.githubusercontent.com/alpha-bet-writeups/img/main/img/ADUnderAttack/KrbAuth/TGS.png)
 
 ### 3. Accessing the Service (AP-REQ & Optional AP-REP)
