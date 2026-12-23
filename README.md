@@ -12,7 +12,9 @@
 
 ### AD Under Attack
 
-[→ Open List](https://alpha-bet-writeups.github.io/ADUnderAttack/ADAttacksList)
+| Topic | Link |
+| :--- | :---: |
+| **Active Directory Attacks List** | [🔗 Open](https://alpha-bet-writeups.github.io/ADUnderAttack/ADAttacksList) |
 
 <br>
 
