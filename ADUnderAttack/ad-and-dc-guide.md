@@ -3,7 +3,7 @@ title: "Active Directory, Domain Controller, and Domains"
 author: "ALPHA-BET"
 category: "Networking / Identity Management"
 date: "2026-12-23"
-description: "A simple, beginner-friendly guide explaining domains, Active Directory, and single Domain Controller setups with ASCII diagrams."
+description: "A simple, beginner-friendly guide explaining domains, Active Directory"
 license: "CC BY-NC-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
 ---
@@ -21,7 +21,7 @@ license_url: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
 > | **License** | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
 >
 > **Description:**  
-> A simple, beginner-friendly guide explaining domains, Active Directory, and single Domain Controller setups with ASCII diagrams.
+> A simple, beginner-friendly guide explaining domains, Active Directory
 
 ---
 
