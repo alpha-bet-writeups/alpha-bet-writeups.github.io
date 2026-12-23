@@ -1,6 +1,3 @@
-![Visits](https://visitor-badge.laobi.icu/badge?page_id=alpha-bet)
-
-![Visits](https://visitor-badge.laobi.icu/badge?page_id=alpha-bet)
 
 # root@alpha-bet:~# whoami
 
